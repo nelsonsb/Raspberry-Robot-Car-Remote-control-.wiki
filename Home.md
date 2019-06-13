@@ -46,6 +46,7 @@ La siguiente versión de la App la modifiqué para que el carro se mueva solo si
 ## Tercera versión (Android App)
 En la tercera versión de la App incluí un switch que me permite encender/apagar una luz que incorporé en el carro.
 
+![Robot Car](screenshots/Screenshot_2019-06-12-20-32-05.png?raw=true "Android App")
 
 ***
 
