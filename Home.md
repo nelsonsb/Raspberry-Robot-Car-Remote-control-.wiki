@@ -46,14 +46,9 @@ La siguiente versión de la App la modifiqué para que el carro se mueva solo si
 ## Tercera versión (Android App)
 En la tercera versión de la App incluí un switch que me permite encender/apagar una luz que incorporé en el carro.
 
-![Robot Car](screenshots/Screenshot_2019-06-12-20-32-05.png?raw=true "Android App")
-
-![alt text](https://raw.githubusercontent.com/nelsonsb/rpi-robot-car-remote-control/master/screenshots/Screenshot_2019-06-12-20-32-05.png)
-
-![alt text](https://github.com/nelsonsb/rpi-robot-car-remote-control/master/screenshots/Screenshot_2019-06-12-20-32-05.png)
+![Robot Car](https://raw.githubusercontent.com/nelsonsb/rpi-robot-car-remote-control/master/screenshots/Screenshot_2019-06-12-20-32-05.png)
 
 ***
-
 
 ## Ejecución del lado del servidor (Raspberry)
 
@@ -79,6 +74,21 @@ El siguiente paso fué convertir mi raspberry al modo Access Point (AP); de esta
 * [Pi4J Project](https://pi4j.com/1.2/index.html)
 * [Build a Buggy](https://projects.raspberrypi.org/en/projects/build-a-buggy)
 * [Setting up a Raspberry Pi as an access point in a standalone network (NAT)](https://www.raspberrypi.org/documentation/configuration/wireless/access-point.md)
+
+***
+
+## Screenshots
+
+![Robot Car](https://raw.githubusercontent.com/nelsonsb/rpi-robot-car-remote-control/master/screenshots/20190509_195732.jpg)
+
+![Robot Car](https://raw.githubusercontent.com/nelsonsb/rpi-robot-car-remote-control/master/screenshots/20190525_150453.jpg)
+
+![Robot Car](https://raw.githubusercontent.com/nelsonsb/rpi-robot-car-remote-control/master/screenshots/20190525_150515.jpg)
+
+![Robot Car](https://raw.githubusercontent.com/nelsonsb/rpi-robot-car-remote-control/master/screenshots/20190525_150538.jpg)
+
+![Robot Car](https://raw.githubusercontent.com/nelsonsb/rpi-robot-car-remote-control/master/screenshots/20190612_213906.jpg)
+
 
 ***
 
