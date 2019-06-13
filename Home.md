@@ -24,6 +24,10 @@ La forma de conexión es muy sencilla, utilizando sockets, solo debes conectarte
 
 En el repositorio existen 2 carpetas : una para la parte del servidor (Java) y otra para la app (Android)
 
+
+***
+
+
 ## Primera Versión (Servidor)
 En la primera versión solo tenía 2 motores para la tracción trasera del carro, pero lamentablemente hacer los giros no funcionaba. Las ruedas del carro patinaban y no giraba muy bien.
 
@@ -59,9 +63,18 @@ No llevo un control muy estricto de las versiones así que posiblemente no se en
 
 ***
 
+## Avances
+
+El siguiente paso fué convertir mi raspberry al modo Access Point (AP); de esta forma se crea una Wifi independiente de la que estoy utilizando y esto me permite utilizar el carro en lugares apartados.
+
+***
+
 ## Referencias utilizadas
 
 * [Pi4J Project](https://pi4j.com/1.2/index.html)
 * [Build a Buggy](https://projects.raspberrypi.org/en/projects/build-a-buggy)
+* [Setting up a Raspberry Pi as an access point in a standalone network (NAT)](https://www.raspberrypi.org/documentation/configuration/wireless/access-point.md)
+
+***
 
 Gracias
