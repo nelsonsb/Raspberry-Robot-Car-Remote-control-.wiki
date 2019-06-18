@@ -39,6 +39,11 @@ Solo fué adicionar 4 nuevos puntos de conexión.
 ## Tercera versión (Servidor)
 En la tercera versión solamente incorporé un pin más para controlar una luz led que adicioné al carro.
 
+## Cuarta versión (Servidor)
+La versión en la que trabajo actualmente, incorpora un sensor de distancia HC-SR04 (Generic) para evitar que el carro colisione con objetos.
+
+***
+
 ## Primera versión (Android App)
 La aplicación en Android no es estéticamente muy bonita que digamos. Solo tiene un par de cuadros de texto para digitar la IP y el puerto a donde se va a conectar y unos botones con las funciones de : avanzar, retroceder, izquierda, derecha y parar.
 
