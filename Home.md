@@ -2,7 +2,8 @@
 
 El objetivo de este proyecto es crear una manera de controlar mi carro robótico creado con una Raspberry Pi 3.
 
-Todo comenzó cuando quise construir mi propio carro a control remoto. Como ya tenía una pequeña experiencia trabajando con arduinos y raspberrys, empecé a investigar cómo fabricarlo.
+Todo comenzó cuando quise construir mi propio carro a control remoto. 
+Como ya tenía una pequeña experiencia trabajando con arduinos y raspberrys, empecé a investigar cómo fabricarlo.
 
 Encontré que se podía construir utilizando una raspberry, arduino o un esp32.
 
@@ -32,7 +33,8 @@ En el repositorio existen 2 carpetas : una para la parte del servidor (Java) y o
 En la primera versión solo tenía 2 motores para la tracción trasera del carro, pero lamentablemente hacer los giros no funcionaba. Las ruedas del carro patinaban y no giraba muy bien.
 
 ## Segunda versión (Servidor)
-Posteriormente adicioné 2 motores más al carro y ya tenía tracción en las 4 ruedas. Esto facilitaba notablemente los giros. Básicamente los cambios se hicieron en el script del lado del servidor. Solo fué adicionar 4 nuevos puntos de conexión.
+Posteriormente adicioné 2 motores más al carro y ya tenía tracción en las 4 ruedas. Esto facilitaba notablemente los giros. Básicamente los cambios se hicieron en el script del lado del servidor. 
+Solo fué adicionar 4 nuevos puntos de conexión.
 
 ## Tercera versión (Servidor)
 En la tercera versión solamente incorporé un pin más para controlar una luz led que adicioné al carro.
@@ -74,6 +76,7 @@ El siguiente paso fué convertir mi raspberry al modo Access Point (AP); de esta
 * [Pi4J Project](https://pi4j.com/1.2/index.html)
 * [Build a Buggy](https://projects.raspberrypi.org/en/projects/build-a-buggy)
 * [Setting up a Raspberry Pi as an access point in a standalone network (NAT)](https://www.raspberrypi.org/documentation/configuration/wireless/access-point.md)
+* [Ultrasonic sensor with Raspberry Pi](https://github.com/oksbwn/Ultrasonic-Sesnor-With-Raspberry-Pi/tree/master/Code/src)
 
 ***
 
